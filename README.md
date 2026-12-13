@@ -1,0 +1,2 @@
+# agriculture-ai-webapp
+public
